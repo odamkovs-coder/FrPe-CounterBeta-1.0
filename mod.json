@@ -1,0 +1,9 @@
+{
+  "geode": "5.0.0",
+  "gd": { "win": "2.2081" },
+  "id": "workspace.interval-work",
+  "name": "Interval Work",
+  "version": "v0.1.0",
+  "developer": "Workspace",
+  "description": "Click timing analysis and configurable counters."
+}
